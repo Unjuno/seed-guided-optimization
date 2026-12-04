@@ -1,0 +1,100 @@
+{
+  "backend": {
+    "clock": "uncontrolled",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cpu_quota": "400000 100000",
+    "mkldnn": true,
+    "numpy": "2.3.5",
+    "python": "3.13.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "thread_env": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    },
+    "threads": 1,
+    "torch": "2.10.0+cpu"
+  },
+  "config": {
+    "adam": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "foreach": false,
+      "fused": false,
+      "lr": 0.005,
+      "weight_decay": 0.001
+    },
+    "alpha": 0.05,
+    "batch": 100,
+    "clean_margin": 0.05,
+    "environment_base": 4200000,
+    "environment_stride": 20000,
+    "epochs": 25,
+    "eval_environments": 48,
+    "fit": 800,
+    "fit_environments": 64,
+    "holm_family": 4,
+    "init_base": 18900000000,
+    "init_stride": 7919,
+    "muon": {
+      "adjust_lr_fn": "match_rms_adamw",
+      "eps": 1e-07,
+      "lr": 0.005,
+      "momentum": 0.95,
+      "nesterov": true,
+      "ns_coefficients": [
+        3.4445,
+        -4.775,
+        2.0315
+      ],
+      "ns_steps": 5,
+      "weight_decay": 0.001
+    },
+    "name": "normmatched-blend-20261205-v1",
+    "norm_match_after": 80,
+    "norm_target": 0.0825,
+    "policies": [
+      "Mraw",
+      "B50raw",
+      "Mmatch",
+      "B50match"
+    ],
+    "pools": 12,
+    "primary_shift_point_gain": 0.01,
+    "reused_historical_test_images": true,
+    "schedule_base": 25500000000,
+    "schedule_stride": 1201,
+    "seeds": 4,
+    "selected_environments": 4,
+    "steps": 200,
+    "test": 809,
+    "test_offset": 5000
+  },
+  "config_hash": "2f927ab1e6fc7476dfa949964fc8338b66b8a9152ca4ca154780702a82a89df9",
+  "created": "2026-12-04T22:26:17.572979+00:00",
+  "data_hashes": {
+    "images": "20def7f70a702f0af9732fbba4375e147a7d54fe70d8c45569b8e7c1c7010c10",
+    "indices": {
+      "control": "8a1985639ef8c57fd7137a2660a2a60960330886f625f95d996f3fec906ca05d",
+      "fit": "6f1827721f75afc420d6f8748018f50e016cd00281fb124cee66e5a4e6714bf4",
+      "selection": "84542af1204545e989aee1c24aa511b3fabe3bde91890ae142b045ce4c007a1b",
+      "test": "40c554a71472f3e979bdf2915ba5f9b16e9d63d9ebd47b69c81babe1b726443e"
+    },
+    "labels": "a3c91c262eddcf7ba8f0e37507c30284493c9b20412ffe4af30d536401f7ba21"
+  },
+  "heldout_constructed": false,
+  "source_hashes": {
+    "PROTOCOL.md": "31cf87fc54504e8cc1dd4766808c69e34ccbcab0e3f64c7c8475edf5c4a283ca",
+    "code/common.py": "ebd2e760dc30f23e1161c0718b192ccfbbf2f70f530f1233e5459f698151bb4a",
+    "code/legacy_study.py": "0f17333062f9ed179ac8e3c3f64895feb27a1e2b73f0bf1e47ebfa5fd7c16af0",
+    "code/norm_match_engine.py": "795927083017d680fba3a35f4091449c11d46956c62e4f82a55808485e984b13",
+    "code/switch_engine.py": "3bbc63af7e00510de64e5e3b45458b6f3dbb5f62514dc8e5271a71e51a5d0f0a",
+    "run_normmatch.py": "1dec5f09d791afa464ad646406dfacfcf4bf3362384893a3d41f4d77c36ec270",
+    "tests/test_norm_match.py": "2a22079737e4fe87dceb3fdd61a240a1458425e63d71527279a3656e8e6e00d3"
+  },
+  "trained_states": 0
+}
