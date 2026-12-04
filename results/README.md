@@ -4,6 +4,10 @@
 
 これは実験の証拠を保管する場所です。探索的な集計、副次評価、事前登録した主要評価を区別してください。**同じ「改善値」でも比較対象が違う表を、手法のランキングとして並べないでください。**
 
+## Issue137：絶対更新ノルムを揃えたMuon/AdamW混合
+
+[登録したHolm4の4検定](normmatched_blend_20261205_primary.csv)、[12環境群×4比較の差](normmatched_blend_20261205_pool_differences.csv)、[4方策の平均CE/正答率](normmatched_blend_20261205_policy_means.csv)、[**事後**符号反転感度](normmatched_blend_20261205_signflip_posthoc.csv)。\`python scripts/check_normmatched_blend_20261205.py\`は公開CSVの統計だけを再計算し、192モデル重みハッシュ・評価時刻・画像再推論は確認しない。元のfreezeとコード/重みはチャット側の完全証拠ZIPを参照。[研究結果と限界](../docs/NORM_MATCHED_BLEND_RESULT_20261205.md)。
+
 ## Issue135：混合hidden更新のclean非劣性＋変換CE改善（2026年11月8日）
 
 [登録済みHolm4の4検定](optimizer_blend_20261108_primary.csv)、[12群×4比較のCE差](optimizer_blend_20261108_pool_effects.csv)、[M/B25/B50/T80の平均値](optimizer_blend_20261108_policy_means.csv)。両混合方式の**群平均**clean非劣性は支持される一方、個別pool保証はない。public `python scripts/check_optimizer_blend_20261108.py` は保存CSVからのみ検算し、元の192 stateとraw-image再推論を検査しない。[詳細結果・陰性事実](../docs/OPTIMIZER_BLEND_CLEAN_RESULT_20261108.md)。

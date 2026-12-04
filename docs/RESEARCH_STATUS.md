@@ -1,6 +1,20 @@
 # Research status
 
-Updated 2026-11-08.
+Updated 2026-12-05.
+
+## Norm-matched optimizer blend (prospective Issue137; 2026-12-05)
+
+[Full signed result, exact proof, limitations and audits](NORM_MATCHED_BLEND_RESULT_20261205.md). Pre-outcome [Issue137](https://github.com/Unjuno/seed-guided-optimization/issues/137) recorded the fixed four-test Holm4 family, all seven source/protocol SHA256, fresh transformation/initialization keys and 0-model freeze. 12 new transformation pools×4 new initialization keys×4 policies = **192 complete Digits MLP trajectories /38,400 applied updates**, globally SHA-sealed before constructing heldout transforms. Same historical Digits809 test images, NOT new-image replication.
+
+**All four registered one-sided t11/Holm4 components and both two-part conjunctions PASS:**
+- Norm-matched B50 vs norm-matched Muon shifted CE **+0.0237741 gain**, 95% pointwiseCI[+.0124071,+.0351410], Holm4 p=.001141 **SUPPORT**.
+- Matched clean CE penalty **+0.0045983**, CI[−.0392239,+.0484205], clean noninferiority margin+.05CE p=.043512 **SUPPORT** (NOT strict clean superiority).
+- Raw B50 vs raw Muon shifted gain **+0.0460082**, CI[+.0359253,+.0560911], Holm4 p=1.416e−6 **SUPPORT**.
+- Raw clean penalty **+0.0065974**, CI[−.0369688,+.0501636], noninferiority p=.043512 **SUPPORT**.
+
+The two norm-matched arms enforced **absolute hidden update Frobenius norm .0825 on every step81..200**, with observed means .082500003/.082500004; raw B50 mean was .0925353 versus raw Muon .0825174. Thus **per-step hidden update magnitude is not a sufficient explanation for the fixed-norm pair's observed performance contrast**. Still no unique direction mediator: real gradient/optimizer-state/trajectory differ after divergence. Descriptive mean cosine between B50's blended and its own Muon candidate direction **.72519**. The magnitude-matched B50 shifted CE gain was smaller than raw (.02377 vs .04601), but this cross-arm contrast was secondary, not a registered mediation estimate.
+
+**No per-pool clean guarantee:** clean penalty >+.05CE in **3/12 pools for both variants** (max norm-matched+.124502 CE). Noninferiority p=.0435 is near the significance boundary; a post-outcome sign-symmetry-dependent Holm4 signflip also yielded .04492 for both clean tests. Scope: reused images, one generator/MLP/backend, no online seed chooser, no equal conventional single-optimizer compute/GPU speed. Evidence ZIP including192 states and frozen source is provided in the originating conversation, **not mirrored to GitHub**. The public checker verifies statistics only.
 
 ## Prospective dual-optimizer hidden-proposal blending, Issue135 (2026-11-08)
 

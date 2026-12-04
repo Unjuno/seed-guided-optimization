@@ -1,0 +1,5 @@
+contrast,observed_mean,null,signflip_unadjusted,exceedances,violations_of_clean_margin,negative_shift_pools,posthoc_signflip_holm4
+matched_shift,0.02377407274040283,0.0,0.001220703125,5,,1,0.003662109375
+matched_clean,0.004598277911911697,0.05,0.0224609375,92,3,,0.044921875
+raw_shift,0.046008211486587125,0.0,0.000244140625,1,,0,0.0009765625
+raw_clean,0.006597407724812793,0.05,0.0263671875,108,3,,0.044921875
